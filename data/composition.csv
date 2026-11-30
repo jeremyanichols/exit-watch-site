@@ -2537,3 +2537,20 @@ date,side,entity,category,eth,items,share_pct
 2026-11-29,entry,anomar.eth,Solo Staker,0,1,0
 2026-11-29,exit,Lido,Liquid Staking,4705,147,92.3
 2026-11-29,exit,(unmapped),,394,7,7.7
+2026-11-30,entry,(unmapped),,407638,6300,75.5
+2026-11-30,entry,P2P.org,Staking Pool,64093,183,11.9
+2026-11-30,entry,OKX,CEX,22428,22,4.2
+2026-11-30,entry,Upbit,CEX,19712,616,3.7
+2026-11-30,entry,Stkr (Ankr),Liquid Staking,7968,249,1.5
+2026-11-30,entry,Lido,Liquid Staking,7702,75,1.4
+2026-11-30,entry,Revolut,CEX,5728,179,1.1
+2026-11-30,entry,Kiln,Staking Pool,2063,10,0.4
+2026-11-30,entry,Coinbase,CEX,1344,42,0.2
+2026-11-30,entry,RockX,Staking Pool,598,2,0.1
+2026-11-30,entry,Abyss Finance,Batch Staking Contract,224,7,0
+2026-11-30,entry,Blockdaemon,Staking Pool,64,2,0
+2026-11-30,entry,anomar.eth,Solo Staker,0,1,0
+2026-11-30,exit,Binance,CEX,26342,823,85.2
+2026-11-30,exit,(unmapped),,2336,73,7.6
+2026-11-30,exit,Lido,Liquid Staking,2209,69,7.1
+2026-11-30,exit,Revolut,CEX,32,1,0.1

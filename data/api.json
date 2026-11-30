@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-11-29T13:15:03.527Z",
+ "generated_at": "2026-11-30T13:15:02.878Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,58 +11,58 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 476504,
-  "internal_eth": 102876
+  "new_stake_eth": 439943,
+  "internal_eth": 99619
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 413829,
-   "share_pct": 71.4,
-   "items": 6421
+   "eth": 407638,
+   "share_pct": 75.5,
+   "items": 6300
   },
   {
    "entity": "P2P.org",
    "category": "Staking Pool",
-   "eth": 88987,
-   "share_pct": 15.4,
-   "items": 272
+   "eth": 64093,
+   "share_pct": 11.9,
+   "items": 183
   },
   {
    "entity": "OKX",
    "category": "CEX",
-   "eth": 25782,
-   "share_pct": 4.4,
-   "items": 27
+   "eth": 22428,
+   "share_pct": 4.2,
+   "items": 22
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 23552,
-   "share_pct": 4.1,
-   "items": 736
-  },
-  {
-   "entity": "Lido",
-   "category": "Liquid Staking",
-   "eth": 8696,
-   "share_pct": 1.5,
-   "items": 95
+   "eth": 19712,
+   "share_pct": 3.7,
+   "items": 616
   },
   {
    "entity": "Stkr (Ankr)",
    "category": "Liquid Staking",
-   "eth": 8032,
+   "eth": 7968,
+   "share_pct": 1.5,
+   "items": 249
+  },
+  {
+   "entity": "Lido",
+   "category": "Liquid Staking",
+   "eth": 7702,
    "share_pct": 1.4,
-   "items": 251
+   "items": 75
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 5952,
-   "share_pct": 1,
-   "items": 186
+   "eth": 5728,
+   "share_pct": 1.1,
+   "items": 179
   },
   {
    "entity": "Kiln",
@@ -84,13 +84,6 @@
    "eth": 598,
    "share_pct": 0.1,
    "items": 2
-  },
-  {
-   "entity": "Figment",
-   "category": "Staking Pool",
-   "eth": 256,
-   "share_pct": 0,
-   "items": 8
   },
   {
    "entity": "labeled individual",
@@ -116,8 +109,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 579379,
-  "exit_eth": 5097,
+  "entry_eth": 539562,
+  "exit_eth": 30912,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
