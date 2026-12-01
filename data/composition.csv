@@ -2554,3 +2554,25 @@ date,side,entity,category,eth,items,share_pct
 2026-11-30,exit,(unmapped),,2336,73,7.6
 2026-11-30,exit,Lido,Liquid Staking,2209,69,7.1
 2026-11-30,exit,Revolut,CEX,32,1,0.1
+2026-12-01,entry,(unmapped),,397109,5028,75.8
+2026-12-01,entry,P2P.org,Staking Pool,64129,184,12.2
+2026-12-01,entry,OKX,CEX,22428,22,4.3
+2026-12-01,entry,Upbit,CEX,18464,577,3.5
+2026-12-01,entry,Lido,Liquid Staking,8502,81,1.6
+2026-12-01,entry,Revolut,CEX,5920,185,1.1
+2026-12-01,entry,Stkr (Ankr),Liquid Staking,3232,101,0.6
+2026-12-01,entry,Kiln,Staking Pool,2063,10,0.4
+2026-12-01,entry,Coinbase,CEX,1344,42,0.3
+2026-12-01,entry,RockX,Staking Pool,598,2,0.1
+2026-12-01,entry,Abyss Finance,Batch Staking Contract,224,7,0
+2026-12-01,entry,Blockdaemon,Staking Pool,64,2,0
+2026-12-01,entry,Figment,Staking Pool,32,1,0
+2026-12-01,entry,anomar.eth,Solo Staker,0,1,0
+2026-12-01,exit,Binance,CEX,178473,5575,84.3
+2026-12-01,exit,Lido,Liquid Staking,27684,865,13.1
+2026-12-01,exit,(unmapped),,3717,116,1.8
+2026-12-01,exit,OKX,CEX,672,21,0.3
+2026-12-01,exit,Figment,Staking Pool,640,20,0.3
+2026-12-01,exit,Kraken,CEX,448,14,0.2
+2026-12-01,exit,Coinbase,CEX,128,4,0.1
+2026-12-01,exit,Kiln,Staking Pool,32,1,0

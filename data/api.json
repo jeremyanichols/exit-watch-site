@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-11-30T13:15:02.878Z",
+ "generated_at": "2026-12-01T13:15:05.528Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,58 +11,58 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 439943,
-  "internal_eth": 99619
+  "new_stake_eth": 463457,
+  "internal_eth": 60651
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 407638,
-   "share_pct": 75.5,
-   "items": 6300
+   "eth": 397109,
+   "share_pct": 75.8,
+   "items": 5028
   },
   {
    "entity": "P2P.org",
    "category": "Staking Pool",
-   "eth": 64093,
-   "share_pct": 11.9,
-   "items": 183
+   "eth": 64129,
+   "share_pct": 12.2,
+   "items": 184
   },
   {
    "entity": "OKX",
    "category": "CEX",
    "eth": 22428,
-   "share_pct": 4.2,
+   "share_pct": 4.3,
    "items": 22
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 19712,
-   "share_pct": 3.7,
-   "items": 616
-  },
-  {
-   "entity": "Stkr (Ankr)",
-   "category": "Liquid Staking",
-   "eth": 7968,
-   "share_pct": 1.5,
-   "items": 249
+   "eth": 18464,
+   "share_pct": 3.5,
+   "items": 577
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 7702,
-   "share_pct": 1.4,
-   "items": 75
+   "eth": 8502,
+   "share_pct": 1.6,
+   "items": 81
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 5728,
+   "eth": 5920,
    "share_pct": 1.1,
-   "items": 179
+   "items": 185
+  },
+  {
+   "entity": "Stkr (Ankr)",
+   "category": "Liquid Staking",
+   "eth": 3232,
+   "share_pct": 0.6,
+   "items": 101
   },
   {
    "entity": "Kiln",
@@ -75,7 +75,7 @@
    "entity": "Coinbase",
    "category": "CEX",
    "eth": 1344,
-   "share_pct": 0.2,
+   "share_pct": 0.3,
    "items": 42
   },
   {
@@ -100,6 +100,13 @@
    "items": 2
   },
   {
+   "entity": "Figment",
+   "category": "Staking Pool",
+   "eth": 32,
+   "share_pct": 0,
+   "items": 1
+  },
+  {
    "entity": "anomar.eth",
    "category": "Solo Staker",
    "eth": 0,
@@ -109,8 +116,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 539562,
-  "exit_eth": 30912,
+  "entry_eth": 524109,
+  "exit_eth": 211712,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
