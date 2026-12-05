@@ -2672,10 +2672,10 @@ date,side,entity,category,eth,items,share_pct
 2026-12-05,entry,Blockdaemon,Staking Pool,96,3,0
 2026-12-05,entry,Figment,Staking Pool,32,1,0
 2026-12-05,entry,anomar.eth,Solo Staker,0,1,0
-2026-12-05,exit,(unmapped),,275883,4381,51.5
-2026-12-05,exit,Binance,CEX,94775,2961,17.7
+2026-12-05,exit,(unmapped),,275915,4382,51.5
+2026-12-05,exit,Binance,CEX,94263,2945,17.6
 2026-12-05,exit,Blockdaemon,Staking Pool,48778,1524,9.1
-2026-12-05,exit,Lido,Liquid Staking,35019,1094,6.5
+2026-12-05,exit,Lido,Liquid Staking,35339,1104,6.6
 2026-12-05,exit,P2P.org,Staking Pool,23601,728,4.4
 2026-12-05,exit,Coinbase,CEX,22337,698,4.2
 2026-12-05,exit,Everstake,Staking Pool,17507,547,3.3

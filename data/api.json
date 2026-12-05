@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-05T13:00:51.747Z",
+ "generated_at": "2026-12-05T13:15:06.375Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -117,7 +117,7 @@
  "crosscheck": {
   "source": "beacon:publicnode",
   "entry_eth": 458648,
-  "exit_eth": 535654,
+  "exit_eth": 535494,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
