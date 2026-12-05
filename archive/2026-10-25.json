@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-04T13:15:03.201Z",
+ "generated_at": "2026-12-05T13:00:51.747Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,58 +11,58 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 429215,
-  "internal_eth": 68371
+  "new_stake_eth": 392317,
+  "internal_eth": 66331
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 352436,
-   "share_pct": 70.8,
-   "items": 5185
+   "eth": 319315,
+   "share_pct": 69.6,
+   "items": 5066
   },
   {
    "entity": "P2P.org",
    "category": "Staking Pool",
-   "eth": 42506,
-   "share_pct": 8.5,
-   "items": 112
+   "eth": 40686,
+   "share_pct": 8.9,
+   "items": 106
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 40000,
-   "share_pct": 8,
+   "share_pct": 8.7,
    "items": 20
   },
   {
    "entity": "OKX",
    "category": "CEX",
-   "eth": 28579,
-   "share_pct": 5.7,
-   "items": 26
+   "eth": 27782,
+   "share_pct": 6.1,
+   "items": 25
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 16448,
-   "share_pct": 3.3,
-   "items": 514
+   "eth": 12864,
+   "share_pct": 2.8,
+   "items": 402
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 7416,
+   "eth": 6872,
    "share_pct": 1.5,
    "items": 51
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 5216,
-   "share_pct": 1,
-   "items": 163
+   "eth": 4832,
+   "share_pct": 1.1,
+   "items": 151
   },
   {
    "entity": "Bitbank",
@@ -74,9 +74,16 @@
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 1696,
+   "eth": 1760,
+   "share_pct": 0.4,
+   "items": 55
+  },
+  {
+   "entity": "Kraken",
+   "category": "CEX",
+   "eth": 1280,
    "share_pct": 0.3,
-   "items": 53
+   "items": 40
   },
   {
    "entity": "Kiln",
@@ -91,13 +98,6 @@
    "eth": 96,
    "share_pct": 0,
    "items": 3
-  },
-  {
-   "entity": "labeled individual",
-   "category": "Batch Staking Contract",
-   "eth": 32,
-   "share_pct": 0,
-   "items": 1
   },
   {
    "entity": "Figment",
@@ -116,8 +116,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 497586,
-  "exit_eth": 490424,
+  "entry_eth": 458648,
+  "exit_eth": 535654,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
