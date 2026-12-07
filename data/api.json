@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-06T13:15:14.304Z",
+ "generated_at": "2026-12-07T13:15:03.352Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,71 +11,71 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 498230,
-  "internal_eth": 58971
+  "new_stake_eth": 452766,
+  "internal_eth": 58671
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 280791,
-   "share_pct": 50.4,
-   "items": 4275
+   "eth": 239850,
+   "share_pct": 46.9,
+   "items": 3986
   },
   {
    "entity": "Kraken",
    "category": "CEX",
    "eth": 136800,
-   "share_pct": 24.6,
+   "share_pct": 26.7,
    "items": 228
-  },
-  {
-   "entity": "P2P.org",
-   "category": "Staking Pool",
-   "eth": 40915,
-   "share_pct": 7.3,
-   "items": 108
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 40000,
-   "share_pct": 7.2,
+   "share_pct": 7.8,
    "items": 20
+  },
+  {
+   "entity": "P2P.org",
+   "category": "Staking Pool",
+   "eth": 37138,
+   "share_pct": 7.3,
+   "items": 100
   },
   {
    "entity": "OKX",
    "category": "CEX",
-   "eth": 31569,
-   "share_pct": 5.7,
-   "items": 27
+   "eth": 30592,
+   "share_pct": 6,
+   "items": 28
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 11680,
-   "share_pct": 2.1,
-   "items": 365
+   "eth": 11648,
+   "share_pct": 2.3,
+   "items": 364
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
    "eth": 6650,
-   "share_pct": 1.2,
-   "items": 40
+   "share_pct": 1.3,
+   "items": 36
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 4352,
-   "share_pct": 0.8,
-   "items": 136
+   "eth": 4384,
+   "share_pct": 0.9,
+   "items": 137
   },
   {
    "entity": "Bitbank",
    "category": "CEX",
    "eth": 2934,
-   "share_pct": 0.5,
+   "share_pct": 0.6,
    "items": 3
   },
   {
@@ -93,13 +93,6 @@
    "items": 7
   },
   {
-   "entity": "Kiln",
-   "category": "Staking Pool",
-   "eth": 101,
-   "share_pct": 0,
-   "items": 3
-  },
-  {
    "entity": "Blockdaemon",
    "category": "Staking Pool",
    "eth": 96,
@@ -114,17 +107,17 @@
    "items": 1
   },
   {
-   "entity": "anomar.eth",
-   "category": "Solo Staker",
-   "eth": 0,
+   "entity": "Kiln",
+   "category": "Staking Pool",
+   "eth": 32,
    "share_pct": 0,
    "items": 1
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 557196,
-  "exit_eth": 615607,
+  "entry_eth": 511436,
+  "exit_eth": 916322,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
