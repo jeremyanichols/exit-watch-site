@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-07T13:15:03.352Z",
+ "generated_at": "2026-12-08T13:15:03.545Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,65 +11,65 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 452766,
-  "internal_eth": 58671
+  "new_stake_eth": 416998,
+  "internal_eth": 63997
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 239850,
-   "share_pct": 46.9,
-   "items": 3986
+   "eth": 230792,
+   "share_pct": 48,
+   "items": 4201
   },
   {
    "entity": "Kraken",
    "category": "CEX",
    "eth": 136800,
-   "share_pct": 26.7,
+   "share_pct": 28.4,
    "items": 228
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 40000,
-   "share_pct": 7.8,
+   "share_pct": 8.3,
    "items": 20
-  },
-  {
-   "entity": "P2P.org",
-   "category": "Staking Pool",
-   "eth": 37138,
-   "share_pct": 7.3,
-   "items": 100
   },
   {
    "entity": "OKX",
    "category": "CEX",
-   "eth": 30592,
-   "share_pct": 6,
-   "items": 28
+   "eth": 30402,
+   "share_pct": 6.3,
+   "items": 27
+  },
+  {
+   "entity": "P2P.org",
+   "category": "Staking Pool",
+   "eth": 17510,
+   "share_pct": 3.6,
+   "items": 61
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 11648,
-   "share_pct": 2.3,
-   "items": 364
+   "eth": 10752,
+   "share_pct": 2.2,
+   "items": 336
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 6650,
-   "share_pct": 1.3,
-   "items": 36
+   "eth": 5820,
+   "share_pct": 1.2,
+   "items": 38
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 4384,
+   "eth": 4096,
    "share_pct": 0.9,
-   "items": 137
+   "items": 128
   },
   {
    "entity": "Bitbank",
@@ -81,9 +81,9 @@
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 1056,
-   "share_pct": 0.2,
-   "items": 33
+   "eth": 1504,
+   "share_pct": 0.3,
+   "items": 47
   },
   {
    "entity": "labeled individual",
@@ -112,12 +112,19 @@
    "eth": 32,
    "share_pct": 0,
    "items": 1
+  },
+  {
+   "entity": "tomgargiulo.eth",
+   "category": "Solo Staker",
+   "eth": 0,
+   "share_pct": 0,
+   "items": 2
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 511436,
-  "exit_eth": 916322,
+  "entry_eth": 480994,
+  "exit_eth": 1070276,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
