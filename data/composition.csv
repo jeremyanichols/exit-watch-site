@@ -2800,3 +2800,39 @@ date,side,entity,category,eth,items,share_pct
 2026-12-08,exit,nbm.eth,Solo Staker,33,1,0
 2026-12-08,exit,109-110.eth,Solo Staker,32,1,0
 2026-12-08,exit,custos.eth,Solo Staker,32,1,0
+2026-12-10,entry,(unmapped),,177164,3667,43.9
+2026-12-10,entry,Kraken,CEX,136800,228,33.9
+2026-12-10,entry,Binance,CEX,40000,20,9.9
+2026-12-10,entry,OKX,CEX,21828,19,5.4
+2026-12-10,entry,Upbit,CEX,10432,326,2.6
+2026-12-10,entry,Lido,Liquid Staking,5116,68,1.3
+2026-12-10,entry,P2P.org,Staking Pool,3909,34,1
+2026-12-10,entry,Revolut,CEX,3456,108,0.9
+2026-12-10,entry,Bitbank,CEX,2934,3,0.7
+2026-12-10,entry,Coinbase,CEX,1664,52,0.4
+2026-12-10,entry,Abyss Finance,Batch Staking Contract,224,7,0.1
+2026-12-10,entry,Blockdaemon,Staking Pool,32,1,0
+2026-12-10,entry,Kiln,Staking Pool,32,1,0
+2026-12-10,entry,tomgargiulo.eth,Solo Staker,0,2,0
+2026-12-10,exit,(unmapped),,711271,10603,44.9
+2026-12-10,exit,Lido,Liquid Staking,392175,12253,24.7
+2026-12-10,exit,Binance,CEX,223891,6996,14.1
+2026-12-10,exit,Coinbase,CEX,64628,2019,4.1
+2026-12-10,exit,Blockdaemon,Staking Pool,48773,1524,3.1
+2026-12-10,exit,Everstake,Staking Pool,41379,1293,2.6
+2026-12-10,exit,P2P.org,Staking Pool,23799,732,1.5
+2026-12-10,exit,Abyss Finance,Batch Staking Contract,23076,721,1.5
+2026-12-10,exit,Kraken,CEX,22284,695,1.4
+2026-12-10,exit,OKX,CEX,9541,298,0.6
+2026-12-10,exit,Upbit,CEX,6048,189,0.4
+2026-12-10,exit,Figment,Staking Pool,5985,187,0.4
+2026-12-10,exit,stakefish,Staking Pool,4448,139,0.3
+2026-12-10,exit,Kiln,Staking Pool,4323,50,0.3
+2026-12-10,exit,Frax Finance,Liquid Staking,2240,70,0.1
+2026-12-10,exit,Bitstamp,CEX,960,30,0.1
+2026-12-10,exit,Swell,Liquid Restaking,256,8,0
+2026-12-10,exit,RockX,Staking Pool,64,2,0
+2026-12-10,exit,imToken,Staking Pool,64,2,0
+2026-12-10,exit,nbm.eth,Solo Staker,33,1,0
+2026-12-10,exit,109-110.eth,Solo Staker,32,1,0
+2026-12-10,exit,custos.eth,Solo Staker,32,1,0

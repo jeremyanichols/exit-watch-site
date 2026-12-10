@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-08T13:15:03.545Z",
+ "generated_at": "2026-12-10T13:15:03.556Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,96 +11,89 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 416998,
-  "internal_eth": 63997
+  "new_stake_eth": 356371,
+  "internal_eth": 47220
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 230792,
-   "share_pct": 48,
-   "items": 4201
+   "eth": 177164,
+   "share_pct": 43.9,
+   "items": 3667
   },
   {
    "entity": "Kraken",
    "category": "CEX",
    "eth": 136800,
-   "share_pct": 28.4,
+   "share_pct": 33.9,
    "items": 228
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 40000,
-   "share_pct": 8.3,
+   "share_pct": 9.9,
    "items": 20
   },
   {
    "entity": "OKX",
    "category": "CEX",
-   "eth": 30402,
-   "share_pct": 6.3,
-   "items": 27
-  },
-  {
-   "entity": "P2P.org",
-   "category": "Staking Pool",
-   "eth": 17510,
-   "share_pct": 3.6,
-   "items": 61
+   "eth": 21828,
+   "share_pct": 5.4,
+   "items": 19
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 10752,
-   "share_pct": 2.2,
-   "items": 336
+   "eth": 10432,
+   "share_pct": 2.6,
+   "items": 326
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 5820,
-   "share_pct": 1.2,
-   "items": 38
+   "eth": 5116,
+   "share_pct": 1.3,
+   "items": 68
+  },
+  {
+   "entity": "P2P.org",
+   "category": "Staking Pool",
+   "eth": 3909,
+   "share_pct": 1,
+   "items": 34
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 4096,
+   "eth": 3456,
    "share_pct": 0.9,
-   "items": 128
+   "items": 108
   },
   {
    "entity": "Bitbank",
    "category": "CEX",
    "eth": 2934,
-   "share_pct": 0.6,
+   "share_pct": 0.7,
    "items": 3
   },
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 1504,
-   "share_pct": 0.3,
-   "items": 47
+   "eth": 1664,
+   "share_pct": 0.4,
+   "items": 52
   },
   {
    "entity": "labeled individual",
    "category": "Batch Staking Contract",
    "eth": 224,
-   "share_pct": 0,
+   "share_pct": 0.1,
    "items": 7
   },
   {
    "entity": "Blockdaemon",
-   "category": "Staking Pool",
-   "eth": 96,
-   "share_pct": 0,
-   "items": 3
-  },
-  {
-   "entity": "Figment",
    "category": "Staking Pool",
    "eth": 32,
    "share_pct": 0,
@@ -123,8 +116,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 480994,
-  "exit_eth": 1070276,
+  "entry_eth": 403591,
+  "exit_eth": 1584687,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
