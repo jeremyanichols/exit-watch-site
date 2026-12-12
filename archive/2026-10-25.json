@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-12T13:00:45.094Z",
+ "generated_at": "2026-12-12T13:15:03.793Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,7 +11,7 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 392932,
+  "new_stake_eth": 393476,
   "internal_eth": 49282
  },
  "entry_composition": [
@@ -19,7 +19,7 @@
    "entity": "Kraken",
    "category": "CEX",
    "eth": 252957,
-   "share_pct": 57.2,
+   "share_pct": 57.1,
    "items": 291
   },
   {
@@ -27,7 +27,7 @@
    "category": null,
    "eth": 141716,
    "share_pct": 32,
-   "items": 2904
+   "items": 2905
   },
   {
    "entity": "Binance",
@@ -53,15 +53,15 @@
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 5468,
-   "share_pct": 1.2,
-   "items": 104
+   "eth": 6012,
+   "share_pct": 1.4,
+   "items": 121
   },
   {
    "entity": "P2P.org",
    "category": "Staking Pool",
    "eth": 4647,
-   "share_pct": 1.1,
+   "share_pct": 1,
    "items": 25
   },
   {
@@ -102,8 +102,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 442214,
-  "exit_eth": 1952322,
+  "entry_eth": 442758,
+  "exit_eth": 1954850,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
