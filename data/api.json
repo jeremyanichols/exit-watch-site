@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-17T13:15:04.666Z",
+ "generated_at": "2026-12-18T13:15:05.368Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,78 +11,78 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 328153,
-  "internal_eth": 19028
+  "new_stake_eth": 294441,
+  "internal_eth": 21875
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 156066,
-   "share_pct": 45,
-   "items": 2755
+   "eth": 157806,
+   "share_pct": 49.9,
+   "items": 2837
   },
   {
    "entity": "Kraken",
    "category": "CEX",
-   "eth": 116157,
-   "share_pct": 33.5,
-   "items": 63
+   "eth": 84605,
+   "share_pct": 26.7,
+   "items": 46
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 30000,
-   "share_pct": 8.6,
+   "share_pct": 9.5,
    "items": 15
   },
   {
    "entity": "OKX",
    "category": "CEX",
    "eth": 27588,
-   "share_pct": 7.9,
+   "share_pct": 8.7,
    "items": 23
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 7646,
-   "share_pct": 2.2,
-   "items": 239
+   "eth": 7488,
+   "share_pct": 2.4,
+   "items": 234
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 4160,
+   "eth": 3872,
    "share_pct": 1.2,
-   "items": 130
+   "items": 121
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 2976,
+   "eth": 2816,
    "share_pct": 0.9,
-   "items": 93
+   "items": 88
   },
   {
    "entity": "P2P.org",
    "category": "Staking Pool",
-   "eth": 1756,
+   "eth": 1533,
    "share_pct": 0.5,
-   "items": 10
+   "items": 7
   },
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 832,
+   "eth": 608,
    "share_pct": 0.2,
-   "items": 26
+   "items": 19
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 347181,
-  "exit_eth": 2643016,
+  "entry_eth": 316316,
+  "exit_eth": 2786287,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
