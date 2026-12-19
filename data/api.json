@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-19T13:01:11.011Z",
+ "generated_at": "2026-12-19T13:15:04.758Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,7 +11,7 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 247124,
+  "new_stake_eth": 247188,
   "internal_eth": 41253
  },
  "entry_composition": [
@@ -46,9 +46,9 @@
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 8672,
+   "eth": 8736,
    "share_pct": 3,
-   "items": 271
+   "items": 273
   },
   {
    "entity": "Upbit",
@@ -81,8 +81,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 288376,
-  "exit_eth": 2782971,
+  "entry_eth": 288440,
+  "exit_eth": 2781627,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
