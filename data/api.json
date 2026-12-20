@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-19T13:15:04.758Z",
+ "generated_at": "2026-12-20T13:15:05.880Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,78 +11,71 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 247188,
-  "internal_eth": 41253
+  "new_stake_eth": 213728,
+  "internal_eth": 39860
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 180592,
-   "share_pct": 62.6,
-   "items": 2955
+   "eth": 172754,
+   "share_pct": 68.1,
+   "items": 2409
+  },
+  {
+   "entity": "OKX",
+   "category": "CEX",
+   "eth": 37418,
+   "share_pct": 14.8,
+   "items": 31
   },
   {
    "entity": "Binance",
    "category": "CEX",
    "eth": 30000,
-   "share_pct": 10.4,
+   "share_pct": 11.8,
    "items": 15
-  },
-  {
-   "entity": "OKX",
-   "category": "CEX",
-   "eth": 29723,
-   "share_pct": 10.3,
-   "items": 25
-  },
-  {
-   "entity": "Kraken",
-   "category": "CEX",
-   "eth": 29696,
-   "share_pct": 10.3,
-   "items": 16
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 8736,
-   "share_pct": 3,
-   "items": 273
-  },
-  {
-   "entity": "Upbit",
-   "category": "CEX",
-   "eth": 4288,
-   "share_pct": 1.5,
-   "items": 134
+   "eth": 7264,
+   "share_pct": 2.9,
+   "items": 227
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 3168,
-   "share_pct": 1.1,
-   "items": 99
+   "eth": 2656,
+   "share_pct": 1,
+   "items": 83
   },
   {
-   "entity": "P2P.org",
-   "category": "Staking Pool",
-   "eth": 1533,
-   "share_pct": 0.5,
-   "items": 7
+   "entity": "Upbit",
+   "category": "CEX",
+   "eth": 2656,
+   "share_pct": 1,
+   "items": 83
   },
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 704,
-   "share_pct": 0.2,
-   "items": 22
+   "eth": 640,
+   "share_pct": 0.3,
+   "items": 20
+  },
+  {
+   "entity": "P2P.org",
+   "category": "Staking Pool",
+   "eth": 200,
+   "share_pct": 0.1,
+   "items": 2
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 288440,
-  "exit_eth": 2781627,
+  "entry_eth": 253588,
+  "exit_eth": 2732138,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
