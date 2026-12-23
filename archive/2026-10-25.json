@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-22T13:15:06.867Z",
+ "generated_at": "2026-12-23T13:15:05.085Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,64 +11,78 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 160568,
-  "internal_eth": 39418
+  "new_stake_eth": 111804,
+  "internal_eth": 45616
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 131067,
-   "share_pct": 65.5,
-   "items": 1268
-  },
-  {
-   "entity": "Binance",
-   "category": "CEX",
-   "eth": 30000,
-   "share_pct": 15,
-   "items": 15
+   "eth": 104171,
+   "share_pct": 66.2,
+   "items": 1411
   },
   {
    "entity": "OKX",
    "category": "CEX",
    "eth": 28551,
-   "share_pct": 14.3,
+   "share_pct": 18.1,
    "items": 22
+  },
+  {
+   "entity": "Binance",
+   "category": "CEX",
+   "eth": 12000,
+   "share_pct": 7.6,
+   "items": 6
   },
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 5504,
-   "share_pct": 2.8,
-   "items": 164
+   "eth": 6176,
+   "share_pct": 3.9,
+   "items": 185
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 2560,
-   "share_pct": 1.3,
-   "items": 80
+   "eth": 3296,
+   "share_pct": 2.1,
+   "items": 103
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 1888,
-   "share_pct": 0.9,
-   "items": 59
+   "eth": 2208,
+   "share_pct": 1.4,
+   "items": 69
+  },
+  {
+   "entity": "Kiln",
+   "category": "Staking Pool",
+   "eth": 550,
+   "share_pct": 0.3,
+   "items": 5
   },
   {
    "entity": "Coinbase",
    "category": "CEX",
-   "eth": 416,
-   "share_pct": 0.2,
-   "items": 13
+   "eth": 448,
+   "share_pct": 0.3,
+   "items": 14
+  },
+  {
+   "entity": "leonlow.eth",
+   "category": "Solo Staker",
+   "eth": 20,
+   "share_pct": 0,
+   "items": 1
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 199986,
-  "exit_eth": 2753783,
+  "entry_eth": 157420,
+  "exit_eth": 2699044,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
