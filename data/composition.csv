@@ -3233,15 +3233,15 @@ date,side,entity,category,eth,items,share_pct
 2026-12-25,exit,stereum.net,Solo Staker,192,6,0
 2026-12-25,exit,Revolut,CEX,128,4,0
 2026-12-25,exit,Stkr (Ankr),Liquid Staking,64,2,0
-2026-12-26,entry,(unmapped),,148214,754,92.8
-2026-12-26,entry,Upbit,CEX,3712,116,2.3
-2026-12-26,entry,OKX,CEX,3329,6,2.1
+2026-12-26,entry,(unmapped),,154363,765,93.1
+2026-12-26,entry,Upbit,CEX,3712,116,2.2
+2026-12-26,entry,OKX,CEX,3329,6,2
 2026-12-26,entry,Lido,Liquid Staking,3264,102,2
 2026-12-26,entry,Revolut,CEX,1120,35,0.7
 2026-12-26,entry,Coinbase,CEX,64,2,0
-2026-12-26,exit,Lido,Liquid Staking,1396119,36434,52.1
-2026-12-26,exit,(unmapped),,733946,13404,27.4
-2026-12-26,exit,Coinbase,CEX,263382,8229,9.8
+2026-12-26,exit,Lido,Liquid Staking,1398581,36511,52.2
+2026-12-26,exit,(unmapped),,733947,13404,27.4
+2026-12-26,exit,Coinbase,CEX,262550,8203,9.8
 2026-12-26,exit,Binance,CEX,128043,4000,4.8
 2026-12-26,exit,Figment,Staking Pool,43403,1356,1.6
 2026-12-26,exit,Everstake,Staking Pool,32011,1000,1.2

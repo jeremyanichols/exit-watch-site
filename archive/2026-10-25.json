@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-26T13:01:28.689Z",
+ "generated_at": "2026-12-26T13:15:05.861Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,29 +11,29 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 154212,
+  "new_stake_eth": 160361,
   "internal_eth": 5491
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 148214,
-   "share_pct": 92.8,
-   "items": 754
+   "eth": 154363,
+   "share_pct": 93.1,
+   "items": 765
   },
   {
    "entity": "Upbit",
    "category": "CEX",
    "eth": 3712,
-   "share_pct": 2.3,
+   "share_pct": 2.2,
    "items": 116
   },
   {
    "entity": "OKX",
    "category": "CEX",
    "eth": 3329,
-   "share_pct": 2.1,
+   "share_pct": 2,
    "items": 6
   },
   {
@@ -60,8 +60,8 @@
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 159703,
-  "exit_eth": 2677498,
+  "entry_eth": 165852,
+  "exit_eth": 2679066,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
