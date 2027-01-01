@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2026-12-31T13:15:07.212Z",
+ "generated_at": "2027-01-01T13:15:08.236Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,50 +11,43 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 11216,
-  "internal_eth": 1599
+  "new_stake_eth": 11515,
+  "internal_eth": 30
  },
  "entry_composition": [
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 10950,
-   "share_pct": 85.4,
-   "items": 113
-  },
-  {
-   "entity": "Lido",
-   "category": "Liquid Staking",
-   "eth": 1024,
-   "share_pct": 8,
-   "items": 32
+   "eth": 10873,
+   "share_pct": 94.2,
+   "items": 43
   },
   {
    "entity": "Upbit",
    "category": "CEX",
-   "eth": 640,
-   "share_pct": 5,
-   "items": 20
+   "eth": 384,
+   "share_pct": 3.3,
+   "items": 12
+  },
+  {
+   "entity": "Lido",
+   "category": "Liquid Staking",
+   "eth": 224,
+   "share_pct": 1.9,
+   "items": 7
   },
   {
    "entity": "Revolut",
    "category": "CEX",
-   "eth": 128,
-   "share_pct": 1,
-   "items": 4
-  },
-  {
-   "entity": "Kiln",
-   "category": "Staking Pool",
-   "eth": 73,
+   "eth": 64,
    "share_pct": 0.6,
-   "items": 1
+   "items": 2
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 12815,
-  "exit_eth": 2727781,
+  "entry_eth": 11545,
+  "exit_eth": 2770877,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true
