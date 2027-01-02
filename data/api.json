@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "generated_at": "2027-01-02T13:01:00.083Z",
+ "generated_at": "2027-01-02T13:15:08.473Z",
  "queues": {
   "exit_eth": 364665,
   "exit_wait_days": 6.33,
@@ -11,29 +11,29 @@
   "apr": 2.55
  },
  "flows": {
-  "new_stake_eth": 1920,
-  "internal_eth": 681
+  "new_stake_eth": 1536,
+  "internal_eth": 638
  },
  "entry_composition": [
   {
    "entity": "Lido",
    "category": "Liquid Staking",
-   "eth": 2366,
-   "share_pct": 91,
-   "items": 55
+   "eth": 2142,
+   "share_pct": 98.5,
+   "items": 48
   },
   {
    "entity": "(unmapped)",
    "category": null,
-   "eth": 235,
-   "share_pct": 9,
-   "items": 24
+   "eth": 32,
+   "share_pct": 1.5,
+   "items": 14
   }
  ],
  "crosscheck": {
   "source": "beacon:publicnode",
-  "entry_eth": 2601,
-  "exit_eth": 2798529,
+  "entry_eth": 2174,
+  "exit_eth": 2799201,
   "vq_entry_eth": 1309352,
   "vq_exit_eth": 364665,
   "flagged": true

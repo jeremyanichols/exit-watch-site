@@ -3425,10 +3425,10 @@ date,side,entity,category,eth,items,share_pct
 2027-01-01,exit,stereum.net,Solo Staker,192,6,0
 2027-01-01,exit,Revolut,CEX,128,4,0
 2027-01-01,exit,Stkr (Ankr),Liquid Staking,96,3,0
-2027-01-02,entry,Lido,Liquid Staking,2366,55,91
-2027-01-02,entry,(unmapped),,235,24,9
-2027-01-02,exit,Lido,Liquid Staking,1838808,50269,65.7
-2027-01-02,exit,(unmapped),,615146,15087,22
+2027-01-02,entry,Lido,Liquid Staking,2142,48,98.5
+2027-01-02,entry,(unmapped),,32,14,1.5
+2027-01-02,exit,Lido,Liquid Staking,1840313,50316,65.7
+2027-01-02,exit,(unmapped),,614314,15061,21.9
 2027-01-02,exit,Binance,CEX,191481,5983,6.8
 2027-01-02,exit,Figment,Staking Pool,34665,1083,1.2
 2027-01-02,exit,Everstake,Staking Pool,32002,1000,1.1
