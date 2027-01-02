@@ -3425,3 +3425,27 @@ date,side,entity,category,eth,items,share_pct
 2027-01-01,exit,stereum.net,Solo Staker,192,6,0
 2027-01-01,exit,Revolut,CEX,128,4,0
 2027-01-01,exit,Stkr (Ankr),Liquid Staking,96,3,0
+2027-01-02,entry,Lido,Liquid Staking,2366,55,91
+2027-01-02,entry,(unmapped),,235,24,9
+2027-01-02,exit,Lido,Liquid Staking,1838808,50269,65.7
+2027-01-02,exit,(unmapped),,615146,15087,22
+2027-01-02,exit,Binance,CEX,191481,5983,6.8
+2027-01-02,exit,Figment,Staking Pool,34665,1083,1.2
+2027-01-02,exit,Everstake,Staking Pool,32002,1000,1.1
+2027-01-02,exit,OKX,CEX,21223,663,0.8
+2027-01-02,exit,Blockdaemon,Staking Pool,19010,594,0.7
+2027-01-02,exit,Coinbase,CEX,9763,305,0.3
+2027-01-02,exit,Kiln,Staking Pool,7543,42,0.3
+2027-01-02,exit,P2P.org,Staking Pool,6899,200,0.2
+2027-01-02,exit,Abyss Finance,Batch Staking Contract,5696,178,0.2
+2027-01-02,exit,Kraken,CEX,5007,153,0.2
+2027-01-02,exit,Upbit,CEX,4640,145,0.2
+2027-01-02,exit,stakefish,Staking Pool,3104,97,0.1
+2027-01-02,exit,86061611630.eth,Solo Staker,1952,61,0.1
+2027-01-02,exit,Puffer Finance,Liquid Restaking,640,20,0
+2027-01-02,exit,imToken,Staking Pool,640,20,0
+2027-01-02,exit,Bitstamp,CEX,288,9,0
+2027-01-02,exit,Swell,Liquid Restaking,288,9,0
+2027-01-02,exit,stereum.net,Solo Staker,192,6,0
+2027-01-02,exit,Revolut,CEX,128,4,0
+2027-01-02,exit,Stkr (Ankr),Liquid Staking,96,3,0
